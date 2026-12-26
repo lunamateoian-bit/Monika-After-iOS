@@ -39,7 +39,7 @@ jobs:
 
       
           git init -q mas
-          git -C mas fetch -q --depth 1 https://github.com/The-Encoders-Club/MonikaModDev-TEC.git main
+          git -C mas fetch -q --depth 1 https://github.com/The-Encoders-Club/MonikaModDev-TEC.git  v0.12.20
           git -C mas checkout -q FETCH_HEAD
 
       - name: Fetch Stockfish 8 (the chess engine MAS uses)
